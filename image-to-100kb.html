@@ -13,7 +13,6 @@
 <meta property="og:title" content="Photo को 100KB में करें | FastPDFimg"><meta property="og:description" content="Photo को 100 KB से कम करें, चाहें तो चौड़ाई-ऊँचाई (px, cm, mm) भी तय करें। मुफ़्त, बिना login, बिना upload।">
 <meta property="og:url" content="https://fastpdfimg.com/image-to-100kb.html"><meta property="og:image" content="https://fastpdfimg.com/og-image.png"><meta property="og:locale" content="hi_IN">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Photo को 100KB में करें | FastPDFimg"><meta name="twitter:description" content="Photo को 100 KB से कम करें, चाहें तो चौड़ाई-ऊँचाई (px, cm, mm) भी तय करें। मुफ़्त, बिना login, बिना upload।"><meta name="twitter:image" content="https://fastpdfimg.com/og-image.png">
-<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FastPDFimg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f9d58'/><path d='M36 6 16 36h14l-4 22 22-32H33z' fill='white'/></svg>">
 <link rel="alternate" hreflang="hi" href="https://fastpdfimg.com/image-to-100kb.html"><link rel="alternate" hreflang="en" href="https://fastpdfimg.com/en/image-to-100kb.html"><link rel="alternate" hreflang="x-default" href="https://fastpdfimg.com/image-to-100kb.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Photo को 100KB में करें", "url": "https://fastpdfimg.com/image-to-100kb.html", "description": "Photo को 100 KB से कम करें, चाहें तो चौड़ाई-ऊँचाई (px, cm, mm) भी तय करें। मुफ़्त, बिना login, बिना upload।", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "inLanguage": ["hi", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Photo को 100KB में कैसे करें?", "acceptedAnswer": {"@type": "Answer", "text": "इस page पर Target size पहले से 100 है। बस photo चुनें; तैयार file 100 KB से कम होगी और उसका size result में दिखेगा।"}}, {"@type": "Question", "name": "क्या file सच में 100 KB से कम होगी?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ। Tool file को 100 × 1000 bytes से नीचे रखता है, ताकि जो portal 1 KB को 1000 bytes गिनते हैं वहाँ भी file पास हो जाए।"}}, {"@type": "Question", "name": "Form में size cm में लिखा हो तो?", "acceptedAnswer": {"@type": "Answer", "text": "Unit में cm चुनें और चौड़ाई-ऊँचाई भरें (जैसे 3.5 और 4.5)। DPI पहले से 200 है; form में अलग DPI लिखा हो तो वह डालें।"}}, {"@type": "Question", "name": "मेरी photo कहीं upload होती है?", "acceptedAnswer": {"@type": "Answer", "text": "नहीं। सारा काम आपके browser में होता है, photo आपके device से बाहर नहीं जाती।"}}]}</script>
@@ -121,7 +120,6 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 .chip{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit}
 .chip.on{background:var(--g);border-color:var(--g);color:#fff}
 .nf{color:var(--mu);text-align:center;padding:22px 0}
-#ins{display:none;margin:8px auto 0;border:1px solid var(--g);background:var(--card);color:var(--g);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
 .okk{display:block;margin:0 auto}
 .okc{stroke-dasharray:151;stroke-dashoffset:151;animation:okd .5s ease-out forwards}
 .okp{stroke-dasharray:40;stroke-dashoffset:40;animation:okd .35s .35s ease-out forwards}
@@ -1089,17 +1087,6 @@ function applyFilter(){
 }
 home.addEventListener('input',e=>{if(e.target.id==='hs'){hq=e.target.value;applyFilter()}});
 home.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;hg=c.dataset.g;home.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));applyFilter()});
-/* ---------- PWA ---------- */
-(function(){
-  if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
-  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-  const b=document.createElement('button');b.id='ins';b.type='button';b.textContent=trL('📲 App की तरह install करें','📲 Install as app');
-  const bd=document.querySelector('.badge');if(bd)bd.after(b);
-  let ev=null;
-  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;if(!standalone)b.style.display='inline-block'});
-  b.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(_){}ev=null;b.style.display='none'};
-  addEventListener('appinstalled',()=>{b.style.display='none'});
-})();
 $('#logo').onclick=showHome;
 renderHome();
 {const id=window.__TOOL||location.hash.slice(1);if(T[id])openTool(id)}

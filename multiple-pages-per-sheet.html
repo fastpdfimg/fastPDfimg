@@ -13,7 +13,6 @@
 <meta property="og:title" content="2 Pages in 1 PDF – 4 in 1, 6 in 1 एक Sheet पर | FastPDFimg"><meta property="og:description" content="PDF के 2, 4, 6, 8 या 9 pages एक ही A4 sheet पर रखें — 100 pages की PDF 50 sheets में। Print में कागज़ बचाएँ। बिना upload, मुफ़्त।">
 <meta property="og:url" content="https://fastpdfimg.com/multiple-pages-per-sheet.html"><meta property="og:image" content="https://fastpdfimg.com/og-image.png"><meta property="og:locale" content="hi_IN">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="2 Pages in 1 PDF – 4 in 1, 6 in 1 एक Sheet पर | FastPDFimg"><meta name="twitter:description" content="PDF के 2, 4, 6, 8 या 9 pages एक ही A4 sheet पर रखें — 100 pages की PDF 50 sheets में। Print में कागज़ बचाएँ। बिना upload, मुफ़्त।"><meta name="twitter:image" content="https://fastpdfimg.com/og-image.png">
-<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FastPDFimg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f9d58'/><path d='M36 6 16 36h14l-4 22 22-32H33z' fill='white'/></svg>">
 <link rel="alternate" hreflang="hi" href="https://fastpdfimg.com/multiple-pages-per-sheet.html"><link rel="alternate" hreflang="en" href="https://fastpdfimg.com/en/multiple-pages-per-sheet.html"><link rel="alternate" hreflang="x-default" href="https://fastpdfimg.com/multiple-pages-per-sheet.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "कई Pages को एक Sheet पर करें (2-in-1, 4-in-1)", "url": "https://fastpdfimg.com/multiple-pages-per-sheet.html", "description": "PDF के 2, 4, 6, 8 या 9 pages एक ही A4 sheet पर रखें — 100 pages की PDF 50 sheets में। Print में कागज़ बचाएँ। बिना upload, मुफ़्त।", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "inLanguage": ["hi", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "100 pages को 50 pages में कैसे करें?", "acceptedAnswer": {"@type": "Answer", "text": "PDF चुनें; default में \"2 pages (2-in-1)\" चुना रहता है। तैयार PDF में हर sheet पर दो pages होंगे, यानी 100 pages के 50 sheets। फिर उसे print करें।"}}, {"@type": "Question", "name": "4 pages एक में कैसे करें?", "acceptedAnswer": {"@type": "Answer", "text": "\"एक sheet पर pages\" में 4 pages (4-in-1) चुनें और \"फिर से करें\" दबाएँ।"}}, {"@type": "Question", "name": "Pages बहुत छोटे दिखें तो?", "acceptedAnswer": {"@type": "Answer", "text": "जितने ज़्यादा pages एक sheet पर होंगे, हर page उतना छोटा छपेगा। छोटे अक्षरों के लिए 2-in-1 सबसे बेहतर है; 6-in-1 या उससे ज़्यादा में पढ़ना कठिन हो सकता है।"}}, {"@type": "Question", "name": "एक ही page की दो copy चाहिए तो?", "acceptedAnswer": {"@type": "Answer", "text": "उसके लिए \"Pages Duplicate (2 Copy)\" tool इस्तेमाल करें, जो हर page की नकल बनाता है।"}}]}</script>
@@ -121,7 +120,6 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 .chip{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit}
 .chip.on{background:var(--g);border-color:var(--g);color:#fff}
 .nf{color:var(--mu);text-align:center;padding:22px 0}
-#ins{display:none;margin:8px auto 0;border:1px solid var(--g);background:var(--card);color:var(--g);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
 .okk{display:block;margin:0 auto}
 .okc{stroke-dasharray:151;stroke-dashoffset:151;animation:okd .5s ease-out forwards}
 .okp{stroke-dasharray:40;stroke-dashoffset:40;animation:okd .35s .35s ease-out forwards}
@@ -1060,17 +1058,6 @@ function applyFilter(){
 }
 home.addEventListener('input',e=>{if(e.target.id==='hs'){hq=e.target.value;applyFilter()}});
 home.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;hg=c.dataset.g;home.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));applyFilter()});
-/* ---------- PWA ---------- */
-(function(){
-  if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
-  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-  const b=document.createElement('button');b.id='ins';b.type='button';b.textContent=trL('📲 App की तरह install करें','📲 Install as app');
-  const bd=document.querySelector('.badge');if(bd)bd.after(b);
-  let ev=null;
-  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;if(!standalone)b.style.display='inline-block'});
-  b.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(_){}ev=null;b.style.display='none'};
-  addEventListener('appinstalled',()=>{b.style.display='none'});
-})();
 $('#logo').onclick=showHome;
 renderHome();
 {const id=window.__TOOL||location.hash.slice(1);if(T[id])openTool(id)}

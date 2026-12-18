@@ -13,7 +13,6 @@
 <meta property="og:title" content="Resize Image – Change Photo Pixel Size Online | FastPDFimg"><meta property="og:description" content="Change the width and height of a photo in pixels. No login, no upload.">
 <meta property="og:url" content="https://fastpdfimg.com/en/resize-image.html"><meta property="og:image" content="https://fastpdfimg.com/og-image.png"><meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Resize Image – Change Photo Pixel Size Online | FastPDFimg"><meta name="twitter:description" content="Change the width and height of a photo in pixels. No login, no upload."><meta name="twitter:image" content="https://fastpdfimg.com/og-image.png">
-<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FastPDFimg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f9d58'/><path d='M36 6 16 36h14l-4 22 22-32H33z' fill='white'/></svg>">
 <link rel="alternate" hreflang="hi" href="https://fastpdfimg.com/resize-image.html"><link rel="alternate" hreflang="en" href="https://fastpdfimg.com/en/resize-image.html"><link rel="alternate" hreflang="x-default" href="https://fastpdfimg.com/resize-image.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Resize Image", "url": "https://fastpdfimg.com/en/resize-image.html", "description": "Change the width and height of a photo in pixels. No login, no upload.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "inLanguage": ["hi", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I make a photo 800 pixels?", "acceptedAnswer": {"@type": "Answer", "text": "Type 800 in maximum width / height and choose the photo."}}, {"@type": "Question", "name": "Will the photo get stretched?", "acceptedAnswer": {"@type": "Answer", "text": "No, the aspect ratio stays the same."}}]}</script>
@@ -121,7 +120,6 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 .chip{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit}
 .chip.on{background:var(--g);border-color:var(--g);color:#fff}
 .nf{color:var(--mu);text-align:center;padding:22px 0}
-#ins{display:none;margin:8px auto 0;border:1px solid var(--g);background:var(--card);color:var(--g);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
 .okk{display:block;margin:0 auto}
 .okc{stroke-dasharray:151;stroke-dashoffset:151;animation:okd .5s ease-out forwards}
 .okp{stroke-dasharray:40;stroke-dashoffset:40;animation:okd .35s .35s ease-out forwards}
@@ -1060,17 +1058,6 @@ function applyFilter(){
 }
 home.addEventListener('input',e=>{if(e.target.id==='hs'){hq=e.target.value;applyFilter()}});
 home.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;hg=c.dataset.g;home.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));applyFilter()});
-/* ---------- PWA ---------- */
-(function(){
-  if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
-  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-  const b=document.createElement('button');b.id='ins';b.type='button';b.textContent=trL('📲 App की तरह install करें','📲 Install as app');
-  const bd=document.querySelector('.badge');if(bd)bd.after(b);
-  let ev=null;
-  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;if(!standalone)b.style.display='inline-block'});
-  b.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(_){}ev=null;b.style.display='none'};
-  addEventListener('appinstalled',()=>{b.style.display='none'});
-})();
 $('#logo').onclick=showHome;
 renderHome();
 {const id=window.__TOOL||location.hash.slice(1);if(T[id])openTool(id)}

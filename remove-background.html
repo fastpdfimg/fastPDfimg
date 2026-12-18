@@ -13,7 +13,6 @@
 <meta property="og:title" content="Remove Background – फ़ोटो का Background हटाएँ | FastPDFimg"><meta property="og:description" content="सादे (एक रंग के) background वाली फ़ोटो, logo या signature का background हटाकर पारदर्शी PNG बनाएँ। बिना login, बिना upload।">
 <meta property="og:url" content="https://fastpdfimg.com/remove-background.html"><meta property="og:image" content="https://fastpdfimg.com/og-image.png"><meta property="og:locale" content="hi_IN">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Remove Background – फ़ोटो का Background हटाएँ | FastPDFimg"><meta name="twitter:description" content="सादे (एक रंग के) background वाली फ़ोटो, logo या signature का background हटाकर पारदर्शी PNG बनाएँ। बिना login, बिना upload।"><meta name="twitter:image" content="https://fastpdfimg.com/og-image.png">
-<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FastPDFimg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
 <link rel="alternate" hreflang="hi" href="https://fastpdfimg.com/remove-background.html"><link rel="alternate" hreflang="en" href="https://fastpdfimg.com/en/remove-background.html"><link rel="alternate" hreflang="x-default" href="https://fastpdfimg.com/remove-background.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "फ़ोटो का Background हटाएँ (Remove Background)", "url": "https://fastpdfimg.com/remove-background.html", "description": "सादे (एक रंग के) background वाली फ़ोटो, logo या signature का background हटाकर पारदर्शी PNG बनाएँ। बिना login, बिना upload।", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "inLanguage": ["hi", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "फ़ोटो का background कैसे हटाएँ?", "acceptedAnswer": {"@type": "Answer", "text": "फ़ोटो चुनें; किनारों से background का रंग अपने-आप पहचाना जाता है। Slider से जाँचें कि ठीक हटा या नहीं, फिर \"PNG Download के लिए तैयार करें\" दबाएँ।"}}, {"@type": "Question", "name": "यह किस तरह की फ़ोटो पर चलता है?", "acceptedAnswer": {"@type": "Answer", "text": "सफ़ेद या किसी एक रंग के सादे background पर: logo, signature, stamp, सफ़ेद पीछे वाली चीज़ें, स्कैन किए कागज़। बिखरे या कई रंगों वाले background (जैसे बाहर खींची गई इंसान की फ़ोटो) पर नतीजा अच्छा नहीं आएगा।"}}, {"@type": "Question", "name": "Download के बाद file का extension क्या होगा?", "acceptedAnswer": {"@type": "Answer", "text": "PNG (.png), जैसे photo-nobg.png, क्योंकि पारदर्शी background सिर्फ़ PNG में रहता है; JPG में पारदर्शिता नहीं होती।"}}, {"@type": "Question", "name": "अंदर का सफ़ेद हिस्सा भी हट गया तो?", "acceptedAnswer": {"@type": "Answer", "text": "\"सिर्फ़ बाहरी background हटाएँ\" वाला डिब्बा चालू रखें; तब सिर्फ़ किनारों से जुड़ा हिस्सा हटता है और अंदर का उसी रंग का हिस्सा बचा रहता है।"}}, {"@type": "Question", "name": "क्या मेरी फ़ोटो कहीं upload होती है?", "acceptedAnswer": {"@type": "Answer", "text": "नहीं। फ़ोटो आपके browser में ही रहती है और page बंद करते ही हट जाती है।"}}]}</script>
@@ -121,7 +120,6 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 .chip{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit}
 .chip.on{background:var(--g);border-color:var(--g);color:#fff}
 .nf{color:var(--mu);text-align:center;padding:22px 0}
-#ins{display:none;margin:8px auto 0;border:1px solid var(--g);background:var(--card);color:var(--g);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
 .okk{display:block;margin:0 auto}
 .okc{stroke-dasharray:151;stroke-dashoffset:151;animation:okd .5s ease-out forwards}
 .okp{stroke-dasharray:40;stroke-dashoffset:40;animation:okd .35s .35s ease-out forwards}
@@ -1060,17 +1058,6 @@ function applyFilter(){
 }
 home.addEventListener('input',e=>{if(e.target.id==='hs'){hq=e.target.value;applyFilter()}});
 home.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;hg=c.dataset.g;home.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));applyFilter()});
-/* ---------- PWA ---------- */
-(function(){
-  if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
-  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-  const b=document.createElement('button');b.id='ins';b.type='button';b.textContent=trL('📲 App की तरह install करें','📲 Install as app');
-  const bd=document.querySelector('.badge');if(bd)bd.after(b);
-  let ev=null;
-  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;if(!standalone)b.style.display='inline-block'});
-  b.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(_){}ev=null;b.style.display='none'};
-  addEventListener('appinstalled',()=>{b.style.display='none'});
-})();
 $('#logo').onclick=showHome;
 renderHome();
 {const id=window.__TOOL||location.hash.slice(1);if(T[id])openTool(id)}

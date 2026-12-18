@@ -13,7 +13,6 @@
 <meta property="og:title" content="Remove Background from Image – Transparent PNG | FastPDFimg"><meta property="og:description" content="Remove a plain (single-colour) background from a photo, logo or signature and get a transparent PNG. No login, no upload.">
 <meta property="og:url" content="https://fastpdfimg.com/en/remove-background.html"><meta property="og:image" content="https://fastpdfimg.com/og-image.png"><meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Remove Background from Image – Transparent PNG | FastPDFimg"><meta name="twitter:description" content="Remove a plain (single-colour) background from a photo, logo or signature and get a transparent PNG. No login, no upload."><meta name="twitter:image" content="https://fastpdfimg.com/og-image.png">
-<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FastPDFimg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
 <link rel="alternate" hreflang="hi" href="https://fastpdfimg.com/remove-background.html"><link rel="alternate" hreflang="en" href="https://fastpdfimg.com/en/remove-background.html"><link rel="alternate" hreflang="x-default" href="https://fastpdfimg.com/remove-background.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Remove Background from Image", "url": "https://fastpdfimg.com/en/remove-background.html", "description": "Remove a plain (single-colour) background from a photo, logo or signature and get a transparent PNG. No login, no upload.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "inLanguage": ["hi", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I remove the background from an image?", "acceptedAnswer": {"@type": "Answer", "text": "Choose the image; the background colour is detected from the edges automatically. Check the preview with the sliders, then press \"Create PNG for download\"."}}, {"@type": "Question", "name": "Which images does it work on?", "acceptedAnswer": {"@type": "Answer", "text": "Plain white or single-colour backgrounds: logos, signatures, stamps, objects on white, scanned paper. It will not do well on busy or multi-colour backgrounds (for example a photo of a person taken outdoors)."}}, {"@type": "Question", "name": "What file type do I get?", "acceptedAnswer": {"@type": "Answer", "text": "A PNG (.png), for example photo-nobg.png, because a transparent background can only be kept in PNG; JPG has no transparency."}}, {"@type": "Question", "name": "What if white parts inside the object disappear?", "acceptedAnswer": {"@type": "Answer", "text": "Keep \"Remove only the outer background\" ticked; then only the part connected to the edges is removed and same-colour areas inside the object stay."}}, {"@type": "Question", "name": "Is my image uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The image stays in your browser and is gone when you close the page."}}]}</script>
@@ -121,7 +120,6 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 .chip{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit}
 .chip.on{background:var(--g);border-color:var(--g);color:#fff}
 .nf{color:var(--mu);text-align:center;padding:22px 0}
-#ins{display:none;margin:8px auto 0;border:1px solid var(--g);background:var(--card);color:var(--g);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
 .okk{display:block;margin:0 auto}
 .okc{stroke-dasharray:151;stroke-dashoffset:151;animation:okd .5s ease-out forwards}
 .okp{stroke-dasharray:40;stroke-dashoffset:40;animation:okd .35s .35s ease-out forwards}
@@ -1060,17 +1058,6 @@ function applyFilter(){
 }
 home.addEventListener('input',e=>{if(e.target.id==='hs'){hq=e.target.value;applyFilter()}});
 home.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;hg=c.dataset.g;home.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));applyFilter()});
-/* ---------- PWA ---------- */
-(function(){
-  if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
-  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-  const b=document.createElement('button');b.id='ins';b.type='button';b.textContent=trL('📲 App की तरह install करें','📲 Install as app');
-  const bd=document.querySelector('.badge');if(bd)bd.after(b);
-  let ev=null;
-  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;if(!standalone)b.style.display='inline-block'});
-  b.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(_){}ev=null;b.style.display='none'};
-  addEventListener('appinstalled',()=>{b.style.display='none'});
-})();
 $('#logo').onclick=showHome;
 renderHome();
 {const id=window.__TOOL||location.hash.slice(1);if(T[id])openTool(id)}
