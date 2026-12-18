@@ -13,6 +13,7 @@
 <meta property="og:title" content="Add Page Numbers to PDF – PDF में Page Number डालें | FastPDFimg"><meta property="og:description" content="PDF के हर page पर नंबर डालें: ऊपर/नीचे, बाएँ/बीच/दाएँ, और 1, 1/10 या Page 1 format में।">
 <meta property="og:url" content="https://fastpdfimg.com/pdf-page-numbers.html"><meta property="og:image" content="https://fastpdfimg.com/og-image.png"><meta property="og:locale" content="hi_IN">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Add Page Numbers to PDF – PDF में Page Number डालें | FastPDFimg"><meta name="twitter:description" content="PDF के हर page पर नंबर डालें: ऊपर/नीचे, बाएँ/बीच/दाएँ, और 1, 1/10 या Page 1 format में।"><meta name="twitter:image" content="https://fastpdfimg.com/og-image.png">
+<link rel="manifest" href="/manifest.json"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FastPDFimg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f9d58'/><path d='M36 6 16 36h14l-4 22 22-32H33z' fill='white'/></svg>">
 <link rel="alternate" hreflang="hi" href="https://fastpdfimg.com/pdf-page-numbers.html"><link rel="alternate" hreflang="en" href="https://fastpdfimg.com/en/pdf-page-numbers.html"><link rel="alternate" hreflang="x-default" href="https://fastpdfimg.com/pdf-page-numbers.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "PDF में Page Number डालें", "url": "https://fastpdfimg.com/pdf-page-numbers.html", "description": "PDF के हर page पर नंबर डालें: ऊपर/नीचे, बाएँ/बीच/दाएँ, और 1, 1/10 या Page 1 format में।", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "inLanguage": ["hi", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "PDF में page number कैसे डालें?", "acceptedAnswer": {"@type": "Answer", "text": "PDF चुनें, Position और Format चुनें, और \"▶ शुरू करें\" दबाएँ।"}}, {"@type": "Question", "name": "Page number दूसरे नंबर से शुरू कर सकते हैं?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ, \"शुरुआत\" box में नंबर बदल दें।"}}]}</script>
@@ -112,6 +113,21 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 #bg-cv{width:100%;height:auto;display:block;cursor:crosshair}
 .bgsw{display:inline-block;width:28px;height:28px;border-radius:8px;border:2px solid var(--bd)}
 .bgl{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--mu)}.bgl input{width:100%}
+
+.sb{position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0 4px}
+.sb input{width:100%;padding:11px 14px;border:1px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font-size:15px;font-family:inherit}
+.sb input:focus{outline:2px solid var(--g);border-color:var(--g)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:99px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.nf{color:var(--mu);text-align:center;padding:22px 0}
+#ins{display:none;margin:8px auto 0;border:1px solid var(--g);background:var(--card);color:var(--g);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+.okk{display:block;margin:0 auto}
+.okc{stroke-dasharray:151;stroke-dashoffset:151;animation:okd .5s ease-out forwards}
+.okp{stroke-dasharray:40;stroke-dashoffset:40;animation:okd .35s .35s ease-out forwards}
+@keyframes okd{to{stroke-dashoffset:0}}
+.dbox,.vbox{animation:okin .35s ease-out}@keyframes okin{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){.okc,.okp{animation:none;stroke-dashoffset:0}.dbox,.vbox{animation:none}}
 </style>
 </head>
 <body>
@@ -223,7 +239,7 @@ async function deliver(outs){
   if(many){await lib('jszip');const z=new JSZip();outs.forEach(o=>z.file(o.name,o.blob));main={blob:await z.generateAsync({type:'blob',compression:'STORE'}),name:APP+'-files.zip'}}
   const mk=o=>{const u=URL.createObjectURL(o.blob);urls.push(u);return u};
   const href=mk(main);
-  box.innerHTML=`<div class="dbox"><div class="okk">✅</div><h2>File तैयार है!</h2><div class="fn">${esc(main.name)}<small>${fmt(main.blob.size)}${many?' • '+outs.length+' files (ZIP)':''}</small></div><a class="dl" id="r-dl" href="${href}" download="${esc(main.name)}"><span>⬇ Download करें</span><span>${fmt(main.blob.size)}</span></a><button class="wa" id="r-wa">🟢 WhatsApp पर भेजें</button><button id="r-op">👁 खोलकर देखें</button><p class="dn okm" hidden>✔ Download शुरू हो गया — Phone की <b>Downloads</b> folder / browser की download list में देखें</p></div>`;
+  box.innerHTML=`<div class="dbox"><svg class="okk" viewBox="0 0 52 52" width="52" height="52" aria-hidden="true"><circle class="okc" cx="26" cy="26" r="24" fill="none" stroke="var(--g)" stroke-width="3"/><path class="okp" d="M14 27l8 8 16-17" fill="none" stroke="var(--g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>File तैयार है!</h2><div class="fn">${esc(main.name)}<small>${fmt(main.blob.size)}${many?' • '+outs.length+' files (ZIP)':''}</small></div><a class="dl" id="r-dl" href="${href}" download="${esc(main.name)}"><span>⬇ Download करें</span><span>${fmt(main.blob.size)}</span></a><button class="wa" id="r-wa">🟢 WhatsApp पर भेजें</button><button id="r-op">👁 खोलकर देखें</button><p class="dn okm" hidden>✔ Download शुरू हो गया — Phone की <b>Downloads</b> folder / browser की download list में देखें</p></div>`;
   if(many||outs[0].note){const l=document.createElement('div');l.className='dbox';l.style.gap='0';l.innerHTML='<div class="dn" style="margin-bottom:6px">अलग-अलग files:</div>';
     outs.slice(0,60).forEach(o=>{const b=document.createElement('a');b.className='dl2';b.href=mk(o);b.download=o.name;b.innerHTML=`<span>${esc(o.name)}</span><span>${esc(o.note||fmt(o.blob.size))}</span>`;l.append(b)});box.append(l)}
   dlFx($('#r-dl'),$('#r-dl').closest('.dbox'));
@@ -284,7 +300,7 @@ function showLazy(r,orig){
 async function deliverV(rows,orig){
   urls.forEach(u=>URL.revokeObjectURL(u));urls=[];
   const box=$('#rs');
-  box.innerHTML=`<div class="vbox"><div class="okk">✅</div><h2>तैयार! अपनी quality चुनें</h2>${orig?`<p class="dn">Original: <b>${fmt(orig)}</b></p>`:''}<div id="vrows"></div></div>`;
+  box.innerHTML=`<div class="vbox"><svg class="okk" viewBox="0 0 52 52" width="52" height="52" aria-hidden="true"><circle class="okc" cx="26" cy="26" r="24" fill="none" stroke="var(--g)" stroke-width="3"/><path class="okp" d="M14 27l8 8 16-17" fill="none" stroke="var(--g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><h2>तैयार! अपनी quality चुनें</h2>${orig?`<p class="dn">Original: <b>${fmt(orig)}</b></p>`:''}<div id="vrows"></div></div>`;
   const wrap=$('#vrows');
   for(const r of rows){r.el=document.createElement('div');r.el.className='vr';wrap.append(r.el);if(r.outs)await fillRow(r,orig);else showLazy(r,orig)}
   box.scrollIntoView({behavior:'smooth',block:'center'});
@@ -935,8 +951,8 @@ reg({id:'imgkb',g:'img',ico:'🎯',name:'Image → X KB',desc:'फोटो/sign
 const G=[['pdf','🛠️ PDF Tools'],['topdf','➡️ PDF बनाएँ'],['frompdf','⬅️ PDF से बदलें'],['img','🖼️ Image Tools'],['xl','📊 Excel Tools']];
 const home=$('#home'),view=$('#view');
 function renderHome(){
-  home.innerHTML=`<div class="hint">⚡ सबसे तेज़: यहीं files <b>drop / paste</b> करें — tool अपने आप चुन लूँगा (photos → PDF, कई PDF → Merge)</div>`+
-  G.map(([g,l])=>`<h3>${l}</h3><div class="grid">`+Object.values(T).filter(t=>t.g===g).map(t=>`<button class="card" data-id="${t.id}"><span class="ic">${t.ico}</span><b>${t.name}</b><small>${t.desc}</small></button>`).join('')+`</div>`).join('');
+  home.innerHTML=homeBar()+`<div class="hint">⚡ सबसे तेज़: यहीं files <b>drop / paste</b> करें — tool अपने आप चुन लूँगा (photos → PDF, कई PDF → Merge)</div>`+
+  G.map(([g,l])=>`<h3 data-g="${g}">${l}</h3><div class="grid" data-g="${g}">`+Object.values(T).filter(t=>t.g===g).map(t=>`<button class="card" data-id="${t.id}"><span class="ic">${t.ico}</span><b>${t.name}</b><small>${t.desc}</small></button>`).join('')+`</div>`).join('');
 }
 home.onclick=e=>{const c=e.target.closest('.card');if(c)openTool(c.dataset.id,null,true)};
 function showHome(){if(window.__TOOL){location.href='index.html';return}cur=null;files=[];view.hidden=true;home.hidden=false;view.innerHTML='';if(location.hash)history.replaceState(null,'',location.pathname+location.search);thumbs.forEach(u=>URL.revokeObjectURL(u));thumbs.clear();window.scrollTo(0,0)}
@@ -1024,6 +1040,36 @@ window.addEventListener('popstate',()=>{if(window.__TOOL)return;const id=locatio
   let d=false;try{d=localStorage.getItem('fp-theme')==='dark'}catch(e){}
   set(d);
   tg.onclick=()=>{d=!d;set(d);try{localStorage.setItem('fp-theme',d?'dark':'light')}catch(e){}};
+})();
+
+/* ---------- search + category ---------- */
+const KW={merge:'merge join combine jodo',split:'split cut separate alag',compress:'compress reduce size kam kb mb',rotate:'rotate ghumao seedha',del:'delete remove pages hatao',org:'organize reorder arrange',pagenum:'page number numbering',watermark:'watermark stamp',dup:'copy duplicate notice 2 copy a4',nup:'n-up 2 in 1 pages per sheet',img2pdf:'jpg photo image png to pdf',pdf2jpg:'pdf to jpg png image',pdf2word:'word doc docx',pdf2excel:'excel xlsx table',pdf2text:'text txt extract',xmerge:'excel csv xls merge combine',sign:'sign signature hastakshar',bgremove:'background remove transparent bg',imgjpg:'jpg jpeg convert',imgpng:'png convert',imgwebp:'webp convert',imgsmall:'compress photo size kb',imgresize:'resize pixel width height',imgkb:'kb 20kb 50kb 100kb photo signature form size'};
+let hq='',hg='all';
+function homeBar(){
+  return `<div class="sb"><input id="hs" type="search" autocomplete="off" enterkeyhint="search" placeholder="${trL('🔍 Tool खोजें… (जैसे: merge, 50 KB, signature)','🔍 Search tools… (e.g. merge, 50 KB, signature)')}"><div class="chips"><button class="chip on" data-g="all">${trL('सभी','All')}</button>`+G.map(([g,l])=>`<button class="chip" data-g="${g}">${l}</button>`).join('')+`</div></div>`;
+}
+function applyFilter(){
+  const ws=hq.toLowerCase().split(/\s+/).filter(Boolean);let any=false;
+  home.querySelectorAll('.card').forEach(c=>{
+    const g=c.parentElement.dataset.g,txt=(c.textContent+' '+(KW[c.dataset.id]||'')).toLowerCase();
+    const ok=(hg==='all'||g===hg)&&ws.every(w=>txt.includes(w));c.hidden=!ok;if(ok)any=true;
+  });
+  home.querySelectorAll('.grid[data-g]').forEach(gr=>{const v=[...gr.children].some(c=>!c.hidden);gr.hidden=!v;gr.previousElementSibling.hidden=!v});
+  const h=home.querySelector('.hint');if(h)h.hidden=!!(hq||hg!=='all');
+  let nf=home.querySelector('.nf');if(!any){if(!nf){nf=document.createElement('div');nf.className='nf';nf.textContent=trL('कोई tool नहीं मिला — दूसरा शब्द आज़माएँ','No tool found - try another word');home.append(nf)}}else if(nf)nf.remove();
+}
+home.addEventListener('input',e=>{if(e.target.id==='hs'){hq=e.target.value;applyFilter()}});
+home.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;hg=c.dataset.g;home.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));applyFilter()});
+/* ---------- PWA ---------- */
+(function(){
+  if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  const b=document.createElement('button');b.id='ins';b.type='button';b.textContent=trL('📲 App की तरह install करें','📲 Install as app');
+  const bd=document.querySelector('.badge');if(bd)bd.after(b);
+  let ev=null;
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;if(!standalone)b.style.display='inline-block'});
+  b.onclick=async()=>{if(!ev)return;ev.prompt();try{await ev.userChoice}catch(_){}ev=null;b.style.display='none'};
+  addEventListener('appinstalled',()=>{b.style.display='none'});
 })();
 $('#logo').onclick=showHome;
 renderHome();
