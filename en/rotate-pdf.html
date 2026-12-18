@@ -108,6 +108,10 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 .sgst{position:absolute;pointer-events:none}
 .sgchip{border:1px solid var(--bd);background:var(--card);border-radius:99px;padding:3px 10px;font-size:12px;color:var(--tx)}.sgchip b{cursor:pointer;margin-left:6px;color:var(--er)}
 .sgpn{font-weight:600;min-width:60px;text-align:center}.sgsz{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--mu)}.sgsz input{width:110px}
+.bgpage{background:repeating-conic-gradient(#d9d9d9 0 25%,#fff 0 50%) 50%/16px 16px}
+#bg-cv{width:100%;height:auto;display:block;cursor:crosshair}
+.bgsw{display:inline-block;width:28px;height:28px;border-radius:8px;border:2px solid var(--bd)}
+.bgl{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--mu)}.bgl input{width:100%}
 </style>
 </head>
 <body>
@@ -123,7 +127,7 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 </main>
 <article class="seo"><h1 style="font-size:22px;margin:14px 0 6px">Rotate PDF Pages – Free, No Upload</h1><p>If some pages of a scanned PDF came out upside down, press the rotate button on each page, or use &quot;Rotate all&quot; to turn the whole PDF.</p>
 <h2>How to use</h2><ol><li>Press "Choose file" above (or drop / paste your file right here).</li><li>Processing starts automatically in your browser - nothing is uploaded.</li><li>When it is ready, press <b>Download</b> or <b>WhatsApp</b>.</li></ol><h2>Why use this tool</h2><ul><li>No account, no login - just use it</li><li>Your files never leave your device</li><li>Works on both phone and computer</li><li>No watermark added by us</li></ul><h2>Frequently asked questions</h2><details><summary>How do I rotate just one page of a PDF?</summary><p>Press the rotate button below that page, then press &quot;Save PDF&quot;.</p></details><details><summary>Does it change my original PDF?</summary><p>No. A new PDF is created and your original file stays untouched.</p></details>
-<h2>People also search for</h2><p>rotate pdf pages • fix upside down pdf • rotate scanned pdf • pdf landscape to portrait</p><h2>More tools</h2><nav aria-label="All tools"><a href="/en/merge-pdf.html">Merge PDF – Combine PDF Files</a><a href="/en/split-pdf.html">Split PDF – Extract Pages</a><a href="/en/compress-pdf.html">Compress PDF – Reduce File Size</a><a href="/en/remove-pdf-pages.html">Remove Pages from PDF</a><a href="/en/organize-pdf.html">Organize PDF – Reorder Pages</a><a href="/en/pdf-page-numbers.html">Add Page Numbers to PDF</a><a href="/en/pdf-watermark.html">Add Watermark to PDF</a><a href="/en/duplicate-pdf-pages.html">2 Copies of Every PDF Page on One A4</a><a href="/en/multiple-pages-per-sheet.html">Multiple Pages per Sheet</a><a href="/en/jpg-to-pdf.html">JPG to PDF – Photos to PDF</a><a href="/en/pdf-to-jpg.html">PDF to JPG</a><a href="/en/pdf-to-word.html">PDF to Word</a><a href="/en/merge-excel.html">Merge Excel Files into One</a><a href="/en/pdf-to-excel.html">PDF to Excel</a><a href="/en/pdf-to-text.html">PDF to Text</a><a href="/en/image-to-jpg.html">Convert Image to JPG</a><a href="/en/image-to-png.html">Convert Image to PNG</a><a href="/en/image-to-webp.html">Convert Image to WebP</a><a href="/en/compress-image.html">Compress Image – Reduce Photo Size</a><a href="/en/resize-image.html">Resize Image</a><a href="/en/image-to-kb.html">Photo / Signature to X KB</a><a href="/en/sign-pdf.html">Sign PDF</a></nav></article>
+<h2>People also search for</h2><p>rotate pdf pages • fix upside down pdf • rotate scanned pdf • pdf landscape to portrait</p><h2>More tools</h2><nav aria-label="All tools"><a href="/en/merge-pdf.html">Merge PDF – Combine PDF Files</a><a href="/en/split-pdf.html">Split PDF – Extract Pages</a><a href="/en/compress-pdf.html">Compress PDF – Reduce File Size</a><a href="/en/remove-pdf-pages.html">Remove Pages from PDF</a><a href="/en/organize-pdf.html">Organize PDF – Reorder Pages</a><a href="/en/pdf-page-numbers.html">Add Page Numbers to PDF</a><a href="/en/pdf-watermark.html">Add Watermark to PDF</a><a href="/en/duplicate-pdf-pages.html">2 Copies of Every PDF Page on One A4</a><a href="/en/multiple-pages-per-sheet.html">Multiple Pages per Sheet</a><a href="/en/jpg-to-pdf.html">JPG to PDF – Photos to PDF</a><a href="/en/pdf-to-jpg.html">PDF to JPG</a><a href="/en/pdf-to-word.html">PDF to Word</a><a href="/en/merge-excel.html">Merge Excel Files into One</a><a href="/en/pdf-to-excel.html">PDF to Excel</a><a href="/en/pdf-to-text.html">PDF to Text</a><a href="/en/image-to-jpg.html">Convert Image to JPG</a><a href="/en/image-to-png.html">Convert Image to PNG</a><a href="/en/image-to-webp.html">Convert Image to WebP</a><a href="/en/compress-image.html">Compress Image – Reduce Photo Size</a><a href="/en/resize-image.html">Resize Image</a><a href="/en/image-to-kb.html">Photo / Signature to X KB</a><a href="/en/sign-pdf.html">Sign PDF</a><a href="/en/remove-background.html">Remove Background</a></nav></article>
 <noscript><p style="padding:16px;text-align:center">Please turn on JavaScript in your browser to use this tool.</p></noscript>
 <footer><div class="fl"><a href="/en/">Home</a><a href="/en/about.html">About / Contact</a><a href="/en/privacy.html">Privacy Policy</a><a href="/en/terms.html">Terms &amp; Disclaimer</a><a href="/en/licenses.html">Open-source Licenses</a></div><div>© 2026 FastPDFimg.com • Your files never leave your device — all processing happens in your browser.</div><div class="tm">PDF, Word, Excel, WhatsApp, Google and other names are trademarks of their respective owners. This site is not affiliated with them.</div></footer>
 <div id="toast"></div>
@@ -763,6 +767,98 @@ async function signEditor(fs){
   return [];
 }
 
+/* ---------- Remove Background (plain / single colour backgrounds) ---------- */
+async function bgEditor(fs){
+  const f=fs[0],ed=$('#ed'),T=trL;
+  let bmp;try{bmp=await createImageBitmap(f,{imageOrientation:'from-image'})}catch(e){try{bmp=await createImageBitmap(f)}catch(e2){throw new Error(T('Photo खुल नहीं पाई','Could not open the image'))}}
+  const sc=Math.min(1,4000/Math.max(bmp.width,bmp.height));
+  const W=Math.max(1,Math.round(bmp.width*sc)),H=Math.max(1,Math.round(bmp.height*sc));
+  const fullC=document.createElement('canvas');fullC.width=W;fullC.height=H;fullC.getContext('2d').drawImage(bmp,0,0,W,H);
+  const pr=Math.min(1,900/Math.max(W,H)),PW=Math.max(1,Math.round(W*pr)),PH=Math.max(1,Math.round(H*pr));
+  const smC=document.createElement('canvas');smC.width=PW;smC.height=PH;smC.getContext('2d').drawImage(fullC,0,0,PW,PH);
+  const small=smC.getContext('2d').getImageData(0,0,PW,PH);
+  const S={key:null,auto:true,tol:25,soft:1,trim:1,outer:true,fill:'transparent',fcol:'#ffffff',pending:false};
+  ed.innerHTML=`<div class="sg">
+  <div class="sgpage bgpage"><canvas id="bg-cv" width="${PW}" height="${PH}"></canvas></div>
+  <div class="sgbox">
+    <div class="sgrow"><span>${T('हटाने वाला रंग:','Colour to remove:')}</span><span id="bg-sw" class="bgsw"></span><button id="bg-auto" class="pri">${T('🎯 अपने-आप (किनारों से)','🎯 Auto (from edges)')}</button></div>
+    <small>${T('Photo पर tap करके कोई और रंग चुन सकते हैं','Tap the image to pick a different colour')}</small>
+    <label class="bgl">${T('कितना हटाएँ (Tolerance)','How much to remove (Tolerance)')} <input id="bg-tol" type="range" min="1" max="100" value="25"></label>
+    <label class="bgl">${T('किनारे मुलायम (Smooth)','Soft edges (Smooth)')} <input id="bg-soft" type="range" min="0" max="4" value="1"></label>
+    <label class="bgl">${T('किनारे छाँटें (Trim)','Trim edges (Trim)')} <input id="bg-trim" type="range" min="0" max="3" value="1"></label>
+    <label class="ck"><input id="bg-out" type="checkbox" checked> ${T('सिर्फ़ बाहरी background हटाएँ (अंदर का उसी रंग का हिस्सा बचा रहेगा)','Remove only the outer background (same-colour parts inside the object stay)')}</label>
+    <div class="sgrow"><span>${T('हटाने के बाद:','Then fill with:')}</span><select id="bg-fill" style="width:auto"><option value="transparent">${T('पारदर्शी (PNG)','Transparent (PNG)')}</option><option value="#ffffff">${T('सफ़ेद','White')}</option><option value="#000000">${T('काला','Black')}</option><option value="custom">${T('दूसरा रंग…','Custom colour…')}</option></select><input id="bg-col" type="color" value="#ffffff" hidden style="width:44px;height:34px;padding:0"></div>
+  </div>
+  <div class="sgrow"><button class="pri" id="bg-save">💾 ${T('PNG Download के लिए तैयार करें','Create PNG for download')}</button></div>
+  </div>`;
+  const q=s=>ed.querySelector(s),cv=q('#bg-cv'),cx=cv.getContext('2d');
+  /* ---- find the background colour from the image edges ---- */
+  function autoKey(im){
+    const w=im.width,h=im.height,d=im.data,bins=new Map();
+    const add=(x,y)=>{const i=(y*w+x)*4,k=(d[i]>>4)<<8|(d[i+1]>>4)<<4|(d[i+2]>>4);let b=bins.get(k);if(!b){b=[0,0,0,0];bins.set(k,b)}b[0]++;b[1]+=d[i];b[2]+=d[i+1];b[3]+=d[i+2]};
+    for(let x=0;x<w;x++){add(x,0);add(x,h-1)}for(let y=1;y<h-1;y++){add(0,y);add(w-1,y)}
+    let best=null;bins.forEach(b=>{if(!best||b[0]>best[0])best=b});return[best[1]/best[0],best[2]/best[0],best[3]/best[0]];
+  }
+  function cut(src,key,tol,soft,trim,outer,fill){
+    const w=src.width,h=src.height,N=w*h,s=src.data,thr=tol*3;
+    const near=new Uint8Array(N);
+    for(let i=0,k=0;k<N;i+=4,k++){const dr=s[i]-key[0],dg=s[i+1]-key[1],db=s[i+2]-key[2];near[k]=Math.sqrt(dr*dr+dg*dg+db*db)<=thr?1:0}
+    let bg;
+    if(!outer)bg=near;else{
+      bg=new Uint8Array(N);const qu=new Int32Array(N);let qh=0,qt=0;
+      const seed=k=>{if(near[k]&&!bg[k]){bg[k]=1;qu[qt++]=k}};
+      for(let x=0;x<w;x++){seed(x);seed((h-1)*w+x)}for(let y=0;y<h;y++){seed(y*w);seed(y*w+w-1)}
+      while(qh<qt){const k=qu[qh++],x=k%w,y=(k-x)/w;
+        if(x>0)seed(k-1);if(x<w-1)seed(k+1);if(y>0)seed(k-w);if(y<h-1)seed(k+w)}
+    }
+    for(let t=0;t<trim;t++){const nb=new Uint8Array(bg);
+      for(let y=0;y<h;y++)for(let x=0;x<w;x++){const k=y*w+x;if(bg[k])continue;
+        if((x>0&&bg[k-1])||(x<w-1&&bg[k+1])||(y>0&&bg[k-w])||(y<h-1&&bg[k+w]))nb[k]=1}
+      bg=nb}
+    let a=new Float32Array(N);for(let k=0;k<N;k++)a[k]=bg[k]?0:1;
+    if(soft>0){const tmp=new Float32Array(N),r=soft,den=2*r+1;
+      for(let y=0;y<h;y++){let acc=0;const o=y*w;for(let x=-r;x<=r;x++)acc+=a[o+Math.min(w-1,Math.max(0,x))];
+        for(let x=0;x<w;x++){tmp[o+x]=acc/den;acc+=a[o+Math.min(w-1,x+r+1)]-a[o+Math.max(0,x-r)]}}
+      for(let x=0;x<w;x++){let acc=0;for(let y=-r;y<=r;y++)acc+=tmp[Math.min(h-1,Math.max(0,y))*w+x];
+        for(let y=0;y<h;y++){a[y*w+x]=acc/den;acc+=tmp[Math.min(h-1,y+r+1)*w+x]-tmp[Math.max(0,y-r)*w+x]}}}
+    const out=new ImageData(w,h),o=out.data;
+    let fr=0,fg=0,fb=0;const solid=fill!=='transparent';if(solid){fr=parseInt(fill.slice(1,3),16);fg=parseInt(fill.slice(3,5),16);fb=parseInt(fill.slice(5,7),16)}
+    for(let k=0,i=0;k<N;k++,i+=4){const al=a[k];
+      if(solid){o[i]=s[i]*al+fr*(1-al);o[i+1]=s[i+1]*al+fg*(1-al);o[i+2]=s[i+2]*al+fb*(1-al);o[i+3]=255}
+      else{o[i]=s[i];o[i+1]=s[i+1];o[i+2]=s[i+2];o[i+3]=Math.round(al*255)}}
+    return out;
+  }
+  const curKey=()=>S.key||autoKey(small);
+  function render(){S.pending=false;
+    const key=curKey();q('#bg-sw').style.background=`rgb(${key.map(Math.round).join(',')})`;
+    const sc=v=>v>0?Math.max(1,Math.round(v*pr)):0;
+    cx.putImageData(cut(small,key,S.tol,sc(S.soft),sc(S.trim),S.outer,S.fill==='custom'?S.fcol:S.fill),0,0);
+  }
+  const later=()=>{if(!S.pending){S.pending=true;requestAnimationFrame(render)}};
+  q('#bg-tol').oninput=e=>{S.tol=+e.target.value;later()};
+  q('#bg-soft').oninput=e=>{S.soft=+e.target.value;later()};
+  q('#bg-trim').oninput=e=>{S.trim=+e.target.value;later()};
+  q('#bg-out').onchange=e=>{S.outer=e.target.checked;later()};
+  q('#bg-fill').onchange=e=>{S.fill=e.target.value;q('#bg-col').hidden=S.fill!=='custom';later()};
+  q('#bg-col').oninput=e=>{S.fcol=e.target.value;later()};
+  q('#bg-auto').onclick=()=>{S.key=null;later()};
+  cv.onclick=e=>{const r=cv.getBoundingClientRect(),x=Math.min(PW-1,Math.max(0,Math.floor((e.clientX-r.left)*PW/r.width))),y=Math.min(PH-1,Math.max(0,Math.floor((e.clientY-r.top)*PH/r.height)));
+    let rr=0,gg=0,bb=0,c=0;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const xx=Math.min(PW-1,Math.max(0,x+dx)),yy=Math.min(PH-1,Math.max(0,y+dy)),i=(yy*PW+xx)*4;rr+=small.data[i];gg+=small.data[i+1];bb+=small.data[i+2];c++}
+    S.key=[rr/c,gg/c,bb/c];later()};
+  q('#bg-save').onclick=async()=>{
+    try{st(T('PNG बन रही है…','Creating PNG…'));await tick();
+      const full=fullC.getContext('2d').getImageData(0,0,W,H);
+      const out=cut(full,curKey(),S.tol,S.soft,S.trim,S.outer,S.fill==='custom'?S.fcol:S.fill);
+      const oc=document.createElement('canvas');oc.width=W;oc.height=H;oc.getContext('2d').putImageData(out,0,0);
+      const blob=await blobOf(oc,'image/png');oc.width=oc.height=0;
+      await deliver([{blob,name:base(f.name)+'-nobg.png'}]);st(T('✅ PNG तैयार!','✅ PNG is ready!'),'ok');
+    }catch(err){console.error(err);st('❌ '+err.message,'err')}
+  };
+  render();
+  st(T('Slider से जाँचें कि background ठीक हटा या नहीं, फिर PNG बनाएँ। (सादे/एक रंग के background पर सबसे अच्छा चलता है)','Check the preview with the sliders, then create the PNG. (Works best on plain / single-colour backgrounds)'));
+  return [];
+}
+
 async function pdf2excel(fs){
   await lib('xlsx');const outs=[];
   for(const f of fs){
@@ -827,6 +923,7 @@ reg({id:'pdf2excel',g:'frompdf',ico:'📊',name:'PDF → Excel',desc:'.xlsx from
 reg({id:'pdf2text',g:'frompdf',ico:'📃',name:'PDF → Text',desc:'All text into a .txt file',in:'pdf',multi:true,run:pdf2text});
 reg({id:'xmerge',g:'xl',ico:'🗂️',name:'Excel Merge',desc:'Combine many Excel / CSV files into one',in:'xls',multi:true,needs:true,sort:true,run:xmerge,opts:`<label>Method<select id="o-xm"><option value="single" selected>All in one sheet</option><option value="sheets">One sheet per file</option></select></label><label class="ck"><input id="o-xs" type="checkbox" checked> Add the source file name to every row</label><label class="ck"><input id="o-xa" type="checkbox"> Take all sheets of each file (otherwise only the first)</label><label class="ck"><input id="o-xd" type="checkbox"> Remove exact duplicate rows</label><label class="ck"><input id="o-xn" type="checkbox"> Renumber the S.NO column from 1</label>`});
 reg({id:'sign',g:'pdf',ico:'✍️',name:'Sign PDF',desc:'Draw or upload your signature and place it',in:'pdf',ed:true,run:signEditor});
+reg({id:'bgremove',g:'img',ico:'🪄',name:'Remove Background',desc:'Remove plain backgrounds from photos and logos',in:'img',ed:true,run:bgEditor});
 reg({id:'imgjpg',g:'img',ico:'🟧',name:'Image → JPG',desc:'JPG from PNG / WebP',in:'img',multi:true,run:convTo('image/jpeg','jpg')});
 reg({id:'imgpng',g:'img',ico:'🟦',name:'Image → PNG',desc:'PNG from JPG / WebP',in:'img',multi:true,run:convTo('image/png','png')});
 reg({id:'imgwebp',g:'img',ico:'🟩',name:'Image → WebP',desc:'Small web format',in:'img',multi:true,run:convTo('image/webp','webp')});
