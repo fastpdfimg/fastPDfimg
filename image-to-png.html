@@ -126,6 +126,25 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 @keyframes okd{to{stroke-dashoffset:0}}
 .dbox,.vbox{animation:okin .35s ease-out}@keyframes okin{from{opacity:0;transform:translateY(8px)}}
 @media(prefers-reduced-motion:reduce){.okc,.okp{animation:none;stroke-dashoffset:0}.dbox,.vbox{animation:none}}
+#st-cv{width:100%;height:auto;display:block}
+#st-stage{touch-action:pan-y}
+.stmk{position:absolute;cursor:grab;border:1.5px dashed var(--c);background:rgba(255,255,255,.35);font-weight:700;line-height:1;white-space:nowrap;user-select:none;-webkit-user-select:none;touch-action:none;padding:1px 3px}
+.stmk:active{cursor:grabbing}
+.stmk.img{padding:0;background:rgba(37,99,235,.06)}.stmk.img img{display:block;width:100%;pointer-events:none}
+.stmk.ph{display:flex;align-items:center;justify-content:center;color:var(--c);background:rgba(37,99,235,.08)}
+.stc{border:1px solid var(--bd);border-left:5px solid var(--c);border-radius:12px;padding:10px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.stc.off>:not(.sth){opacity:.45}
+.sth{display:flex;gap:8px;align-items:center}.sth input[type=checkbox]{width:20px;height:20px;flex:none}
+.sth .nm{flex:1;min-width:0;font-weight:600;border:0;border-bottom:1px dashed var(--bd);border-radius:0;background:transparent;padding:3px}
+.stf{display:grid;grid-template-columns:repeat(auto-fit,minmax(105px,1fr));gap:8px}
+.stc label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--mu)}
+.stc label.ck{flex-direction:row;color:var(--tx)}.stc label.ck input{width:auto}
+.stc input[type=color]{height:38px;padding:2px;width:100%}.stc input[type=file]{font-size:13px;width:100%}
+.stc small{color:var(--mu)}
+.stpad{width:100%;height:auto;aspect-ratio:720/260;background:#fff;border:2px dashed var(--bd);border-radius:10px;touch-action:none;cursor:crosshair;display:block}
+.stc .sgtabs,.stc .sgrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stc [data-p]{display:flex;flex-direction:column;gap:8px}.stc [data-p][hidden]{display:none}
+.stc .rtf{align-items:end}
 </style>
 </head>
 <body>
@@ -141,7 +160,7 @@ footer{text-align:center;color:var(--mu);font-size:11.5px;padding:0 16px 26px}
 </main>
 <article class="seo"><h1 style="font-size:22px;margin:14px 0 6px">Image को PNG में बदलें – मुफ़्त, बिना Upload</h1><p>PNG में quality का असर नहीं पड़ता, इसलिए तीनों विकल्प pixel size के हिसाब से अलग हैं।</p>
 <h2>कैसे इस्तेमाल करें</h2><ol><li>ऊपर "फाइल चुनें" दबाएँ (या file यहीं drop / paste करें)।</li><li>Processing आपके browser में अपने-आप शुरू हो जाती है — कोई upload नहीं।</li><li>तैयार होने पर <b>Download</b> या <b>WhatsApp</b> बटन दबाएँ।</li></ol><h2>इस tool की खास बातें</h2><ul><li>बिना account, बिना login — सीधे इस्तेमाल करें</li><li>Files आपके device से बाहर नहीं जातीं</li><li>Phone और computer दोनों पर चलता है</li><li>Output पर हमारी तरफ़ से कोई watermark नहीं</li></ul><h2>अक्सर पूछे जाने वाले सवाल</h2><details><summary>JPG को PNG कैसे बनाएँ?</summary><p>Photo चुनें और PNG download करें।</p></details><details><summary>PNG का size बड़ा क्यों आता है?</summary><p>PNG बिना quality खोए save होता है, इसलिए अक्सर JPG से बड़ा होता है; Small option से size घटाएँ।</p></details><details><summary>JPEG को PNG में कैसे बदलें?</summary><p>JPEG/JPG photo चुनें और PNG download करें।</p></details>
-<h2>लोग इसे ऐसे भी खोजते हैं</h2><p>jpg to png • jpeg to png • webp to png • image to png • photo ko png me badle • png converter online</p><h2>और tools</h2><nav aria-label="सभी tools"><a href="merge-pdf.html">PDF जोड़ें</a><a href="split-pdf.html">PDF अलग करें</a><a href="compress-pdf.html">PDF का Size कम करें</a><a href="rotate-pdf.html">PDF घुमाएँ</a><a href="remove-pdf-pages.html">PDF से Pages हटाएँ</a><a href="organize-pdf.html">PDF Organize करें</a><a href="pdf-page-numbers.html">PDF में Page Number डालें</a><a href="pdf-watermark.html">PDF पर Watermark लगाएँ</a><a href="duplicate-pdf-pages.html">PDF के हर Page की 2 Copy एक A4 पर</a><a href="multiple-pages-per-sheet.html">कई Pages को एक Sheet पर करें</a><a href="jpg-to-pdf.html">Photo / JPG से PDF बनाएँ</a><a href="pdf-to-jpg.html">PDF से JPG बनाएँ</a><a href="pdf-to-word.html">PDF से Word बनाएँ</a><a href="merge-excel.html">कई Excel files को एक में जोड़ें</a><a href="pdf-to-excel.html">PDF से Excel बनाएँ</a><a href="pdf-to-text.html">PDF से Text निकालें</a><a href="image-to-jpg.html">Image को JPG में बदलें</a><a href="image-to-webp.html">Image को WebP में बदलें</a><a href="compress-image.html">Photo का Size कम करें</a><a href="resize-image.html">Photo Resize करें</a><a href="image-to-kb.html">Photo / Signature को X KB में बदलें</a><a href="sign-pdf.html">PDF पर Signature लगाएँ</a><a href="remove-background.html">फ़ोटो का Background हटाएँ</a></nav></article>
+<h2>लोग इसे ऐसे भी खोजते हैं</h2><p>jpg to png • jpeg to png • webp to png • image to png • photo ko png me badle • png converter online</p><h2>और tools</h2><nav aria-label="सभी tools"><a href="merge-pdf.html">PDF जोड़ें</a><a href="split-pdf.html">PDF अलग करें</a><a href="compress-pdf.html">PDF का Size कम करें</a><a href="rotate-pdf.html">PDF घुमाएँ</a><a href="remove-pdf-pages.html">PDF से Pages हटाएँ</a><a href="organize-pdf.html">PDF Organize करें</a><a href="pdf-page-numbers.html">PDF में Page Number डालें</a><a href="pdf-watermark.html">PDF पर Watermark लगाएँ</a><a href="duplicate-pdf-pages.html">PDF के हर Page की 2 Copy एक A4 पर</a><a href="multiple-pages-per-sheet.html">कई Pages को एक Sheet पर करें</a><a href="jpg-to-pdf.html">Photo / JPG से PDF बनाएँ</a><a href="pdf-to-jpg.html">PDF से JPG बनाएँ</a><a href="pdf-to-word.html">PDF से Word बनाएँ</a><a href="merge-excel.html">कई Excel files को एक में जोड़ें</a><a href="pdf-to-excel.html">PDF से Excel बनाएँ</a><a href="pdf-to-text.html">PDF से Text निकालें</a><a href="image-to-jpg.html">Image को JPG में बदलें</a><a href="image-to-webp.html">Image को WebP में बदलें</a><a href="compress-image.html">Photo का Size कम करें</a><a href="resize-image.html">Photo Resize करें</a><a href="image-to-kb.html">Photo / Signature को X KB में बदलें</a><a href="sign-pdf.html">PDF पर Signature लगाएँ</a><a href="remove-background.html">फ़ोटो का Background हटाएँ</a><a href="stamp-pdf.html">PDF में क्र. तारीख और सिग्नेचर जोड़ें</a></nav></article>
 <noscript><p style="padding:16px;text-align:center">यह tool चलाने के लिए browser में JavaScript चालू करें।</p></noscript>
 <footer><div class="fl"><a href="/guides.html">उपयोगी गाइड</a><a href="index.html">Home</a><a href="about.html">About / Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Disclaimer</a><a href="licenses.html">Open-source Licenses</a></div><div>© 2026 FastPDFimg.com • आपकी files आपके device से बाहर नहीं जातीं — सारा processing आपके browser में होता है।</div><div class="tm">PDF, Word, Excel, WhatsApp, Google आदि नाम उनके-उनके मालिकों के trademark हैं। इस site का उनसे कोई संबंध नहीं है।</div></footer>
 <div id="toast"></div>
@@ -873,6 +892,218 @@ async function bgEditor(fs){
   return [];
 }
 
+/* ---------- Stamp PDF: serial no., date, text and signature on every page ---------- */
+async function stampSigCanvas(file,removeBg){
+  let bmp;try{bmp=await createImageBitmap(file,{imageOrientation:'from-image'})}catch(e){bmp=await createImageBitmap(file)}
+  const sc=Math.min(1,900/bmp.width),w=Math.max(1,Math.round(bmp.width*sc)),h=Math.max(1,Math.round(bmp.height*sc));
+  const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.drawImage(bmp,0,0,w,h);
+  if(!removeBg)return c;
+  {const t=x.getImageData(0,0,w,h),dd=t.data;let tr=0;for(let i=3;i<dd.length;i+=16)if(dd[i]<200)tr++;
+   if(tr>(dd.length/16)*.02)return stampCrop(c)||c}
+  const im=x.getImageData(0,0,w,h),d=im.data,N=w*h,lum=new Float32Array(N);
+  for(let i=0,k=0;i<d.length;i+=4,k++)lum[k]=.299*d[i]+.587*d[i+1]+.114*d[i+2];
+  const TS=40,gw=Math.ceil(w/TS),gh=Math.ceil(h/TS),grid=new Float32Array(gw*gh);
+  for(let gy=0;gy<gh;gy++)for(let gx=0;gx<gw;gx++){const arr=[];
+    for(let y=gy*TS;y<Math.min(h,gy*TS+TS);y+=2)for(let xx=gx*TS;xx<Math.min(w,gx*TS+TS);xx+=2)arr.push(lum[y*w+xx]);
+    arr.sort((p,q)=>p-q);grid[gy*gw+gx]=arr[Math.floor(arr.length*.85)]||255}
+  const gv=(gx,gy)=>grid[Math.max(0,Math.min(gh-1,gy))*gw+Math.max(0,Math.min(gw-1,gx))];
+  for(let y=0,k=0;y<h;y++){const fy=y/TS-.5,y0=Math.floor(fy),ty=fy-y0;
+    for(let xx=0;xx<w;xx++,k++){const fx=xx/TS-.5,x0=Math.floor(fx),tx=fx-x0;
+      const bgl=Math.max(110,(gv(x0,y0)*(1-tx)+gv(x0+1,y0)*tx)*(1-ty)+(gv(x0,y0+1)*(1-tx)+gv(x0+1,y0+1)*tx)*ty);
+      const L=lum[k],ratio=L/bgl;let a=(.86-ratio)/(.86-.45);a=a<=0?0:a>=1?1:Math.pow(a,.8);
+      const i=k*4,kk=Math.min(1,.55*255/Math.max(L,1));
+      d[i]=Math.min(255,d[i]*kk*.9);d[i+1]=Math.min(255,d[i+1]*kk*.9);d[i+2]=Math.min(255,d[i+2]*kk*.9);d[i+3]=Math.round(a*255)}}
+  x.putImageData(im,0,0);return stampCrop(c)||c;
+}
+function stampCrop(c){
+  const x=c.getContext('2d'),w=c.width,h=c.height,d=x.getImageData(0,0,w,h).data;let x0=w,y0=h,x1=-1,y1=-1;
+  for(let y=0;y<h;y++)for(let xx=0;xx<w;xx++){if(d[(y*w+xx)*4+3]>20){if(xx<x0)x0=xx;if(xx>x1)x1=xx;if(y<y0)y0=y;if(y>y1)y1=y}}
+  if(x1<0)return null;const m=6;x0=Math.max(0,x0-m);y0=Math.max(0,y0-m);x1=Math.min(w-1,x1+m);y1=Math.min(h-1,y1+m);
+  const o=document.createElement('canvas');o.width=x1-x0+1;o.height=y1-y0+1;o.getContext('2d').drawImage(c,x0,y0,o.width,o.height,0,0,o.width,o.height);return o;
+}
+async function stampEditor(fs){
+  const f=fs[0],T=trL,ed=$('#ed');await lib('pdflib');
+  const buf=await f.arrayBuffer();
+  try{await PDFLib.PDFDocument.load(buf,{ignoreEncryption:true})}catch(e){throw new Error(T('PDF खुल नहीं पाई (password/खराब file?)','PDF could not be opened (password or damaged file?)'))}
+  const doc=await openPdfjs(f),n=doc.numPages;
+  const d0=new Date(),today=String(d0.getDate()).padStart(2,'0')+'-'+String(d0.getMonth()+1).padStart(2,'0')+'-'+d0.getFullYear();
+  const COL=['#e11d48','#7c3aed','#0d9488','#d97706','#db2777','#4d7c0f','#0369a1'];
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+  let uid=0,page=1,pw=595,tok=0;
+  const items=[
+    {id:uid++,kind:'num',on:true,name:T('क्र. (सीरियल नं.)','Serial no.'),size:11,x:.065,y:.075,start:1,pre:'',suf:'',color:'#000000'},
+    {id:uid++,kind:'txt',on:true,name:T('तारीख','Date'),size:11,x:.80,y:.075,text:today,color:'#000000'},
+    {id:uid++,kind:'sig',on:true,name:T('हस्ताक्षर','Signature'),width:90,x:.70,y:.345,all:true,wt:true,file:null,url:'',aspect:.4,tab:'draw',col:'#111111'}
+  ];
+  items.forEach((it,i)=>it.c=i==2?'#2563eb':COL[i]);
+  const find=id=>items.find(i=>i.id==id);
+  const val=(it,i)=>it.kind==='num'?it.pre+(Number(it.start||0)+i)+it.suf:(it.text||'');
+  ed.innerHTML=`<div class="sg">
+  <div class="sgbox"><small>${T('रंगीन डिब्बों को उँगली या mouse से खींचकर सही जगह रखें। यही जगह सभी pages पर लगेगी। जिसका ✔ हटा दें, वह PDF में नहीं लगेगा।','Drag the coloured boxes to the right spot with your finger or mouse. The same spot is used on every page. Untick an item to leave it out.')}</small>
+    <div class="sgrow"><button id="st-pv">◀</button><span id="st-pn" class="sgpn"></span><button id="st-nx">▶</button></div>
+    <div class="sgpage" id="st-stage"><canvas id="st-cv"></canvas></div></div>
+  <div id="st-items" class="sg"></div>
+  <div class="sgbox"><b>${T('+ और कुछ जोड़ें','+ Add more')}</b>
+    <div class="sgrow"><button data-add="date">${T('+ तारीख','+ Date')}</button><button data-add="sig">${T('+ हस्ताक्षर','+ Signature')}</button><button data-add="txt">${T('+ लिखा हुआ text','+ Text')}</button><button data-add="num">${T('+ बढ़ता नंबर','+ Counter')}</button></div>
+    <small>${T('जैसे: फ़ाइल नं., पेज नं., कार्यालय का नाम, कोई दूसरी तारीख। हर चीज़ का साइज़ और जगह अलग।','For example: file no., page no., office name, another date. Each item has its own size and place.')}</small></div>
+  <div class="sgrow"><button class="pri" id="st-save">💾 ${T('Stamped PDF बनाएँ','Create stamped PDF')}</button></div>
+  </div>`;
+  const q=s=>ed.querySelector(s),stage=q('#st-stage'),cv=q('#st-cv'),box=q('#st-items');
+  function initSig(c,it){
+    const pad=c.querySelector('.stpad'),px=pad.getContext('2d'),ok=c.querySelector('.sgok');let dr=false,lp=null,ink=false;
+    const pt=e=>{const r=pad.getBoundingClientRect();return{x:(e.clientX-r.left)*pad.width/r.width,y:(e.clientY-r.top)*pad.height/r.height}};
+    pad.onpointerdown=e=>{dr=true;ink=true;lp=pt(e);pad.setPointerCapture(e.pointerId);px.strokeStyle=it.col;px.lineWidth=5;px.lineCap=px.lineJoin='round';px.beginPath();px.moveTo(lp.x,lp.y);px.lineTo(lp.x+.01,lp.y);px.stroke();e.preventDefault()};
+    pad.onpointermove=e=>{if(!dr)return;const p=pt(e),m={x:(lp.x+p.x)/2,y:(lp.y+p.y)/2};px.strokeStyle=it.col;px.beginPath();px.moveTo(lp.x,lp.y);px.quadraticCurveTo(lp.x,lp.y,m.x,m.y);px.lineTo(p.x,p.y);px.stroke();lp=p;e.preventDefault()};
+    pad.onpointerup=pad.onpointercancel=()=>{dr=false};
+    c.onclick=e=>{
+      const b=e.target.closest('button');if(!b)return;
+      if(b.dataset.t){it.tab=b.dataset.t;c.querySelectorAll('[data-t]').forEach(x=>x.classList.toggle('pri',x===b));c.querySelectorAll('[data-p]').forEach(x=>x.hidden=x.dataset.p!==it.tab);return}
+      if(b.dataset.c){it.col=b.dataset.c;c.querySelectorAll('[data-c]').forEach(x=>x.classList.toggle('pri',x===b));return}
+      if(b.dataset.clr){px.clearRect(0,0,pad.width,pad.height);ink=false;return}
+      if(b.dataset.use){
+        if(!ink){st('❌ '+T('पहले signature बनाएँ','Draw your signature first'),'err');return}
+        const cc=document.createElement('canvas');cc.width=pad.width;cc.height=pad.height;cc.getContext('2d').drawImage(pad,0,0);
+        const o=stampCrop(cc);if(!o){st('❌ '+T('Signature खाली है','The signature is empty'),'err');return}
+        it.file=null;it.cv=o;it.aspect=o.height/o.width;it.url=o.toDataURL('image/png');
+        ok.textContent='✔ '+T('Signature तैयार है (नई बनाकर बदल सकते हैं)','Signature is ready (make a new one to replace it)');
+        st('✅ '+T('Signature लग गई — अब उसे पेज पर खींचकर रखें','Signature added - now drag it into place on the page'),'ok');
+        buildMarks();c.scrollIntoView({block:'nearest'});
+      }
+    };
+  }
+  function buildCards(){
+    box.innerHTML='';
+    items.forEach(it=>{
+      const c=document.createElement('div');c.className='stc'+(it.on?'':' off');c.style.setProperty('--c',it.c);c.dataset.id=it.id;
+      const num=(k,l,min,max)=>`<label>${l}<input type="number" data-k="${k}" value="${it[k]}" ${min!=null?`min="${min}" max="${max}"`:''}></label>`;
+      const txt=(k,l,ph)=>`<label>${l}<input type="text" data-k="${k}" value="${esc(it[k]||'')}" ${ph?`placeholder="${ph}"`:''}></label>`;
+      const col=`<label>${T('रंग','Colour')}<input type="color" data-k="color" value="${it.color||'#000000'}"></label>`;
+      let h=`<div class="sth"><input type="checkbox" data-k="on" ${it.on?'checked':''}><input class="nm" type="text" data-k="name" value="${esc(it.name)}">${it.custom?'<button data-del="1">✕</button>':''}</div>`;
+      if(it.kind==='num')h+=`<div class="stf">${num('start',T('शुरुआती नंबर','Start at'))}${num('size',T('साइज़ (pt)','Size (pt)'),5,60)}${col}</div><div class="stf">${txt('pre',T('आगे का text','Text before'),T('जैसे SWS/','e.g. SWS/'))}${txt('suf',T('पीछे का text','Text after'))}</div><small>${T('हर page पर नंबर अपने आप 1 बढ़ेगा।','The number goes up by 1 on every page.')}</small>`;
+      if(it.kind==='txt')h+=`<div class="stf">${txt('text',T('क्या लिखना है','What to write'))}${num('size',T('साइज़ (pt)','Size (pt)'),5,60)}${col}</div>`;
+      if(it.kind==='sig')h+=`<small class="sgok">${it.url?'✔ '+T('Signature तैयार है (नई बनाकर बदल सकते हैं)','Signature is ready (make a new one to replace it)'):T('पहले signature बनाएँ या photo चुनें','First draw a signature or choose a photo')}</small>
+        <div class="sgtabs"><button data-t="draw" class="${it.tab==='draw'?'pri':''}">${T('✍️ हाथ से बनाएँ','✍️ Draw it')}</button><button data-t="photo" class="${it.tab==='photo'?'pri':''}">${T('📷 Photo से','📷 From a photo')}</button></div>
+        <div data-p="draw" ${it.tab==='draw'?'':'hidden'}><canvas class="stpad" width="720" height="260"></canvas>
+          <div class="sgrow"><span>${T('रंग:','Ink:')}</span><button data-c="#111111" class="${it.col==='#111111'?'pri':''}">⚫ ${T('काला','Black')}</button><button data-c="#1a3fb0" class="${it.col==='#1a3fb0'?'pri':''}">🔵 ${T('नीला','Blue')}</button><button data-clr="1">🧹 ${T('मिटाएँ','Clear')}</button></div>
+          <small>${T('ऊपर की जगह में उँगली या mouse से signature करें','Sign in the box above with your finger or mouse')}</small>
+          <button class="pri" data-use="1">${T('✔ यह signature इस्तेमाल करें','✔ Use this signature')}</button></div>
+        <div data-p="photo" ${it.tab==='photo'?'':'hidden'}><small>${T('सफ़ेद कागज़ पर pen से की हुई signature की साफ़ photo चुनें','Choose a clear photo of your signature (pen on white paper)')}</small><input type="file" data-k="file" accept="image/png,image/jpeg,image/webp"><label class="ck"><input type="checkbox" data-k="wt" ${it.wt?'checked':''}> ${T('सफ़ेद background हटाएँ','Remove white background')}</label></div>
+        <label>${T('चौड़ाई','Width')}<input type="range" data-k="width" min="30" max="250" value="${it.width}"></label><label class="ck"><input type="checkbox" data-k="all" ${it.all?'checked':''}> ${T('हर page पर लगाएँ (नहीं तो सिर्फ़ page 1)','Put on every page (otherwise page 1 only)')}</label>`;
+      h+=`<div class="stf rtf"><label>${T('घुमाव (डिग्री)','Rotate (degrees)')}<input type="number" data-k="rot" min="-180" max="180" step="5" value="${it.rot||0}"></label><button data-r90="1">↻ 90°</button><button data-r0="1">${T('सीधा','Reset')}</button></div>`;
+      c.innerHTML=h;box.appendChild(c);if(it.kind==='sig')initSig(c,it);
+      const upd=async e=>{
+        const t=e.target,k=t.dataset.k;if(!k)return;
+        if(k==='file'){if(e.type!=='change')return;const fl=t.files[0];if(!fl)return;it.file=fl;
+          try{await sigProc(it)}catch(er){st('❌ '+T('Photo पढ़ नहीं पाया','Could not read the photo'),'err')}buildCards();buildMarks();return}
+        if(k==='on'||k==='wt'||k==='all'){if(e.type!=='change')return;it[k]=t.checked;
+          if(k==='on'){c.classList.toggle('off',!it.on);buildMarks()}
+          if(k==='wt'&&it.file){await sigProc(it);buildMarks()}
+          layout();return}
+        if(e.type!=='input')return;
+        it[k]=(['size','start','width','rot'].includes(k))?Number(t.value)||0:t.value;
+        layout();
+      };
+      c.addEventListener('input',upd);c.addEventListener('change',upd);
+      const setRot=v=>{v=((Math.round(v)%360)+360)%360;if(v>180)v-=360;it.rot=v;c.querySelector('[data-k="rot"]').value=v;layout()};
+      c.querySelector('[data-r90]').onclick=()=>setRot((it.rot||0)+90);c.querySelector('[data-r0]').onclick=()=>setRot(0);
+      c.querySelector('[data-del]')?.addEventListener('click',()=>{items.splice(items.indexOf(it),1);buildCards();buildMarks()});
+    });
+  }
+  async function sigProc(it){
+    const c=await stampSigCanvas(it.file,it.wt);
+    it.cv=c;it.aspect=c.height/c.width;it.url=c.toDataURL('image/png');
+  }
+  function buildMarks(){
+    stage.querySelectorAll('.stmk').forEach(e=>e.remove());
+    items.forEach(it=>{
+      if(!it.on)return;
+      const m=document.createElement('div');m.className='stmk';m.dataset.id=it.id;m.style.setProperty('--c',it.c);
+      if(it.kind==='sig'){if(it.url){m.classList.add('img');const im=new Image();im.src=it.url;im.alt='';m.appendChild(im)}else m.classList.add('ph')}
+      stage.appendChild(m);drag(m,it);
+    });
+    layout();
+  }
+  function drag(el,it){
+    el.addEventListener('pointerdown',e=>{
+      e.preventDefault();el.setPointerCapture(e.pointerId);
+      const r=stage.getBoundingClientRect(),ox=e.clientX-el.offsetLeft-r.left,oy=e.clientY-el.offsetTop-r.top;
+      const mv=ev=>{
+        let x=ev.clientX-r.left-ox,y=ev.clientY-r.top-oy;
+        x=Math.max(0,Math.min(r.width-el.offsetWidth,x));y=Math.max(0,Math.min(r.height-el.offsetHeight,y));
+        it.x=x/r.width;it.y=y/r.height;layout();
+      };
+      const up=()=>{el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);el.removeEventListener('pointercancel',up)};
+      el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
+    });
+  }
+  function layout(){
+    const w=cv.clientWidth,h=cv.clientHeight,s=w/pw;
+    stage.querySelectorAll('.stmk').forEach(m=>{
+      const it=find(m.dataset.id);if(!it)return;
+      m.style.left=it.x*w+'px';m.style.top=it.y*h+'px';m.style.transform=it.rot?`rotate(${it.rot}deg)`:'';
+      if(it.kind==='sig'){m.style.width=it.width*s+'px';if(!it.url){m.textContent=T('हस्ताक्षर','Signature');m.style.fontSize=Math.max(9,11*s)+'px';m.style.height=it.width*.4*s+'px'}}
+      else{m.style.fontSize=it.size*s+'px';m.style.color=it.color||'#000';m.textContent=val(it,page-1)||'…';it.mwp=m.offsetWidth/s;it.mhp=m.offsetHeight/s}
+    });
+  }
+  window.addEventListener('resize',layout);
+  async function showPage(k){
+    page=Math.max(1,Math.min(n,k));const t=++tok;q('#st-pn').textContent=`${T('पेज','Page')} ${page} / ${n}`;
+    const p=await doc.getPage(page),v1=p.getViewport({scale:1}),ro=0;pw=v1.width;
+    const c=await renderPage(p,Math.min(2.2,Math.max(1,900/v1.width)));if(t!==tok){c.width=c.height=0;return}
+    const sw=ro%180!==0;cv.width=sw?c.height:c.width;cv.height=sw?c.width:c.height;
+    const x=cv.getContext('2d');x.save();x.translate(cv.width/2,cv.height/2);x.rotate(ro*Math.PI/180);x.drawImage(c,-c.width/2,-c.height/2);x.restore();c.width=c.height=0;layout();
+  }
+    q('#st-pv').onclick=()=>showPage(page-1);q('#st-nx').onclick=()=>showPage(page+1);
+  ed.querySelector('[data-add]').parentElement.onclick=e=>{
+    const b=e.target.closest('[data-add]');if(!b)return;const kind=b.dataset.add,m=items.filter(i=>i.custom).length;
+    const base0={id:uid++,custom:true,on:true,c:COL[(items.length+2)%COL.length],x:.1+m*.03,y:.15+m*.05,color:'#000000'};
+    if(kind==='sig')items.push({...base0,kind:'sig',name:T('नया हस्ताक्षर','New signature'),width:90,all:true,wt:true,file:null,url:'',aspect:.4,tab:'draw',col:'#111111'});
+    else if(kind==='date')items.push({...base0,kind:'txt',name:T('नई तारीख','New date'),size:11,text:today});
+    else items.push({...base0,kind,name:kind==='num'?T('नया नंबर','New counter'):T('नया text','New text'),size:11,text:'',start:1,pre:'',suf:''});
+    buildCards();buildMarks();
+  };
+  /* ---- create the PDF ---- */
+  q('#st-save').onclick=async()=>{
+    try{
+      const act=items.filter(i=>i.on);
+      if(!act.length)throw new Error(T('कम से कम एक चीज़ का ✔ लगाएँ','Tick at least one item'));
+      for(const it of act)if(it.kind!=='sig'){const t=val(it,0)+(it.text||'');if([...t].some(ch=>ch.charCodeAt(0)>255))throw new Error('"'+it.name+'" '+T('में हिंदी/विशेष अक्षर हैं — अभी सिर्फ़ अंक और English अक्षर लगते हैं','has Hindi/special characters - only digits and English letters can be stamped for now'))}
+      st(T('PDF बन रही है…','Creating PDF…'));await tick();
+      const {PDFDocument,StandardFonts,rgb,degrees}=PDFLib;
+      const out=await PDFDocument.load(buf,{ignoreEncryption:true}),font=await out.embedFont(StandardFonts.Helvetica);
+      let noSig=false;
+      for(const it of act)if(it.kind==='sig'){if(it.cv){it.img=await out.embedPng(await u8(await blobOf(it.cv,'image/png')))}else noSig=true}
+      const pages=out.getPages();
+      for(let i=0;i<pages.length;i++){
+        const p=pages[i],r=((p.getRotation().angle%360)+360)%360;
+        let cb;try{cb=p.getCropBox()}catch(e){cb=p.getMediaBox()}
+        const W=cb.width,H=cb.height,ox=cb.x,oy=cb.y,dW=r%180?H:W,dH=r%180?W:H;
+        const map=(du,dv)=>r===0?[du,H-dv]:r===90?[dv,du]:r===180?[W-du,dv]:[W-dv,H-du];
+        for(const it of act){
+          if(it.kind==='sig'){
+            if(!it.img||(!it.all&&i>0))continue;
+            const wp=it.width,hp=wp*it.aspect,th=(it.rot||0)*Math.PI/180;let [ax,ay]=map(it.x*dW,it.y*dH+hp);
+            if(th){const cu=it.x*dW+wp/2,cv_=it.y*dH+hp/2,dx=-wp/2,dy=hp/2;[ax,ay]=map(cu+dx*Math.cos(th)-dy*Math.sin(th),cv_+dx*Math.sin(th)+dy*Math.cos(th))}
+            p.drawImage(it.img,{x:ox+ax,y:oy+ay,width:wp,height:hp,rotate:degrees(r-(it.rot||0))});
+          }else{
+            const hx=(it.color||'#000000').slice(1),tx=val(it,i);let [ax,ay]=map(it.x*dW+1,it.y*dH+it.size*.92);
+            if(it.rot){const th=it.rot*Math.PI/180,cu=it.x*dW+(it.mwp||0)/2,cv_=it.y*dH+(it.mhp||it.size)/2,dx=-font.widthOfTextAtSize(tx,it.size)/2,dy=it.size*.42;[ax,ay]=map(cu+dx*Math.cos(th)-dy*Math.sin(th),cv_+dx*Math.sin(th)+dy*Math.cos(th))}
+            p.drawText(tx,{x:ox+ax,y:oy+ay,size:it.size,font,color:rgb(parseInt(hx.slice(0,2),16)/255,parseInt(hx.slice(2,4),16)/255,parseInt(hx.slice(4,6),16)/255),rotate:degrees(r-(it.rot||0))});
+          }
+        }
+        if(i%50===49){st(T(`बन रही है… ${i+1}/${pages.length}`,`Creating… ${i+1}/${pages.length}`));await tick()}
+      }
+      const blob=new Blob([await out.save()],{type:'application/pdf'});
+      await deliver([{blob,name:base(f.name)+'-stamped.pdf'}]);
+      st(T('✅ तैयार!','✅ Ready!')+(noSig?' '+T('(हस्ताक्षर की फ़ोटो नहीं चुनी थी, इसलिए वह नहीं लगा)','(no signature photo was chosen, so it was left out)'):''),'ok');
+    }catch(err){console.error(err);st('❌ '+err.message,'err')}
+  };
+  buildCards();buildMarks();await showPage(1);
+  st(T(`${n} pages — डिब्बों को खींचकर जगह तय करें, फिर "Stamped PDF बनाएँ" दबाएँ`,`${n} pages - drag the boxes into place, then press "Create stamped PDF"`));
+  return [];
+}
+
+
 async function pdf2excel(fs){
   await lib('xlsx');const outs=[];
   for(const f of fs){
@@ -938,6 +1169,7 @@ reg({id:'pdf2text',g:'frompdf',ico:'📃',name:'PDF → Text',desc:'सारा
 reg({id:'xmerge',g:'xl',ico:'🗂️',name:'Excel Merge',desc:'कई Excel/CSV files एक में जोड़ें',in:'xls',multi:true,needs:true,sort:true,run:xmerge,opts:`<label>तरीका<select id="o-xm"><option value="single" selected>सबको एक ही sheet में</option><option value="sheets">हर file की अलग sheet</option></select></label><label class="ck"><input id="o-xs" type="checkbox" checked> हर row के आगे source file का नाम जोड़ें</label><label class="ck"><input id="o-xa" type="checkbox"> file की सारी sheets लें (नहीं तो सिर्फ़ पहली)</label><label class="ck"><input id="o-xd" type="checkbox"> बिल्कुल same (duplicate) rows हटाएँ</label><label class="ck"><input id="o-xn" type="checkbox"> S.NO column 1 से दोबारा number करें</label>`});
 reg({id:'sign',g:'pdf',ico:'✍️',name:'Sign PDF',desc:'Signature बनाएँ या photo से लगाएँ',in:'pdf',ed:true,run:signEditor});
 reg({id:'bgremove',g:'img',ico:'🪄',name:'Remove Background',desc:'सादे background वाली photo/logo का background हटाएँ',in:'img',ed:true,run:bgEditor});
+reg({id:'stamp',g:'pdf',ico:'🔢',name:'PDF में क्र. तारीख और सिग्नेचर जोड़ें',desc:'हर page पर बढ़ता नंबर, तारीख और हस्ताक्षर लगाएँ',in:'pdf',ed:true,run:stampEditor});
 reg({id:'imgjpg',g:'img',ico:'🟧',name:'Image → JPG',desc:'PNG/WebP से JPG',in:'img',multi:true,run:convTo('image/jpeg','jpg')});
 reg({id:'imgpng',g:'img',ico:'🟦',name:'Image → PNG',desc:'JPG/WebP से PNG',in:'img',multi:true,run:convTo('image/png','png')});
 reg({id:'imgwebp',g:'img',ico:'🟩',name:'Image → WebP',desc:'छोटा web format',in:'img',multi:true,run:convTo('image/webp','webp')});
