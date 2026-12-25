@@ -1235,7 +1235,7 @@ function openTool(id,pre,gesture){
     files=pre.filter(OK[t.in]);if(!t.multi)files=files.slice(0,1);
     if(!files.length){st('❌ Wrong file type for this tool','err')}
     else{renderList();if(!t.needs)go()}
-  }else if(!t.needs&&gesture){fin.click()}
+  }
 }
 function renderList(){
   const fl=$('#fl');if(!fl)return;
